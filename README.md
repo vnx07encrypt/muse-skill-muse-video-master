@@ -1,17 +1,17 @@
 # Muse Skill: Video Master
 
-Skill buat AI agent untuk merencanakan video pendek dari nol: hook, struktur, prompt generate, sampai QC hasil akhir.
+An AI-agent skill for planning short videos from zero: hook, structure, generation prompts, and final QC.
 
-## Yang dicakup skill ini
-- Mulai dari hook 3 detik pertama: satu kalimat yang bikin orang berhenti scroll, bukan judul yang sopan
-- Susun struktur klip: hook, isi satu poin utuh, penutup yang beda dari pembuka biar tidak terasa loop
-- Tulis prompt generate yang lengkap dalam satu blok siap copy, termasuk larangan teks dan watermark di dalamnya
-- Hemat kredit generate: nilai risiko tiap foto sebelum generate, pakai formula yang sudah terbukti, revisi kecil saja
-- QC hasil generate frame demi frame sebelum dinyatakan bersih: tangan, kaki, rambut, watermark, gerakan aneh
-- Gabung klip dengan transisi halus dan musik bebas royalti, ekspor 1080x1920
+## What this skill covers
+- Start from the first-3-seconds hook: one sentence that stops the scroll, not a polite title
+- Structure the clip: hook, one whole point, a closing different from the opening so it never feels like a loop
+- Write complete generation prompts in one copy-ready block, including no-text and no-watermark negatives inside it
+- Save generation credits: rate each photo's risk before generating, reuse the proven formula, small changes only
+- QC generated results frame by frame before calling them clean: hands, feet, hair, watermark, strange motion
+- Join clips with smooth transitions and royalty-free music, export 1080x1920
 
-## Cara pakai
-Simpan file SKILL.md di folder skill agent kamu, lalu ikuti urutannya setiap bikin video pendek baru.
+## How to use
+Save the SKILL.md file in your agent's skill folder, then follow the order for every new short video.
 
-## Catatan
-Ditulis dari produksi video affiliate dan edukasi beneran: hook yang lemah tidak bisa diselamatkan edit bagus, dan QC yang jujur menghemat lebih banyak kredit daripada prompt yang nekat.
+## Notes
+Written from real affiliate and education video production: a weak hook cannot be saved by good editing, and honest QC saves more credits than a reckless prompt.
